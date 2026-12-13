@@ -1,0 +1,17 @@
+{
+  "name": "delhi-metro-multiplayer-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket multiplayer server for Delhi Metro 3D HTML game",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
